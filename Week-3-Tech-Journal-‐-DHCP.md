@@ -2,7 +2,7 @@ DHCP!
 
 
 ## Troubleshooting
-* DHCP Server 
+* Client was sending discover packet, but DHCP couldn't listen to
 
 Permanent Configuration (NetworkManager - Recommended):
 Ensure NetworkManager is managing the interface.
