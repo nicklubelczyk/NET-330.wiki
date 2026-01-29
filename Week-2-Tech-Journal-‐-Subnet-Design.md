@@ -46,6 +46,14 @@ How to set VLAN Trunk Port (Core):
     Switch(config-if)# switchport mode trunk
     Switch(config-if)# switchport trunk allowed vlan XXX,XXX,...
     Switch(config-if)# exit
+
+## Enable Ip Routing
+
+    (config)ip routing (turns on routing on multilayer switches)
+    (config)interface vlan 100 (brings you into vlan interface config mode)
+    (config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
+    NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
+
 ## My Subnet Table
 | VLAN | VLAN_NAME  | Hosts Needed | Network         | Netmask           | Router Address |
 |------|------------|--------------|-----------------|-------------------|----------------|
