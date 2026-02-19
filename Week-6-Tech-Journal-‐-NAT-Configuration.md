@@ -1,4 +1,4 @@
-## Lab 1 Overview
+# Lab 1 Overview
 In this lab, we have a web server connected to Router 1. Our web server is using the  **Private** IP address of 10.0.0.2. We want to configure static NAT to masquerade the source IP, so we want to use a static "mapping" of 50.0.0.1 as the  **public IP address**  for this server. Our task is to configure NAT on Router 1 to translate to the web server's local IP of 10.0.0.2 to a public address of 50.0.0.1.
 **We want 10.0.0.2 to be accessible as 50.0.0.1 from 30.0.0.2**
 ![static_nat_blank (1)](https://github.com/user-attachments/assets/6d797f62-a9b5-47a2-9223-f860d223c849)
@@ -49,8 +49,8 @@ Router 0:
 ### Create Static Rule:
 	R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1
 
-## Lab 2 Overview
-In Dynamic Nat, translations are made IP to IP. So you need as many global IP address as you have inside local address. That's an issue if you have few global IP address and hundreds of inside local address to translate. In such situations, you need to use PAT.
+# Lab 2 Overview
+With Dynamic Nat, translations are made IP to IP. So you need as many global IP address as you have inside local address. That's an issue if you have few global IP address and hundreds of inside local address to translate. In such situations, you need to use PAT.
 
 For this lab, we are going to configure the topology below so that the **private address PC's (on the 192.168.0.0/24 network) will all use 30.0.0.120 as their (shared) Public IP address**
 ### Making the Default Routes go to Router 2:
