@@ -46,7 +46,7 @@ exit
 ```
 ## OSPF Authentication
 
-### Border-Router1
+**Border-Router1**
 ```
 enable
 configure terminal
@@ -55,7 +55,7 @@ ip ospf authentication
 ip ospf authentication-key cisco
 exit
 ```
-### DataCenter-Router3
+**DataCenter-Router3**
 ```
 enable
 configure terminal
@@ -72,7 +72,7 @@ ip ospf authentication
 ip ospf authentication-key cisco
 exit
 ```
-### East-Router2
+**East-Router2**
 ```
 enable
 configure terminal
@@ -85,7 +85,7 @@ ip ospf authentication
 ip ospf authentication-key cisco
 exit
 ```
-### West-Router4
+**West-Router4**
 ```
 enable
 configure terminal
