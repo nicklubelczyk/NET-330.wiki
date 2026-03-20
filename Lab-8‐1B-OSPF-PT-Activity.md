@@ -44,7 +44,60 @@ network 10.22.1.32 0.0.0.3 area 0
 network 10.22.40.0 0.0.0.255 area 0
 exit
 ```
+## OSPF Authentication
 
+### Border-Router1
+```
+enable
+configure terminal
+interface GigabitEthernet0/0
+ip ospf authentication
+ip ospf authentication-key cisco
+exit
+```
+### DataCenter-Router3
+```
+enable
+configure terminal
+interface GigabitEthernet0/0
+ip ospf authentication
+ip ospf authentication-key cisco
+exit
+interface GigabitEthernet0/1
+ip ospf authentication
+ip ospf authentication-key cisco
+exit
+interface GigabitEthernet0/2
+ip ospf authentication
+ip ospf authentication-key cisco
+exit
+```
+### East-Router2
+```
+enable
+configure terminal
+interface GigabitEthernet0/0
+ip ospf authentication
+ip ospf authentication-key cisco
+exit
+interface GigabitEthernet0/1
+ip ospf authentication
+ip ospf authentication-key cisco
+exit
+```
+### West-Router4
+```
+enable
+configure terminal
+interface GigabitEthernet0/0
+ip ospf authentication
+ip ospf authentication-key cisco
+exit
+interface GigabitEthernet0/1
+ip ospf authentication
+ip ospf authentication-key cisco
+exit
+```
 ## Useful Diagnostic Commands
 
 ```
